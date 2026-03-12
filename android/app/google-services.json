@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "297421437991",
+    "project_id": "ingenious-f0fa4",
+    "storage_bucket": "ingenious-f0fa4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297421437991:android:a30a6ccc58a171c9856202",
+        "android_client_info": {
+          "package_name": "com.example.ingeniousapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_viqpAS7DOAea82cg-c3cbplcT1GGD0I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
